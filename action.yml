@@ -1,4 +1,4 @@
-name: 'QuantumGuard PQC Scanner'
+name: 'QuantumGuard PQC'
 description: 'Privacy-first Post-Quantum Cryptography vulnerability scanner and auto-remediator.'
 author: 'QuantumGuard'
 branding:
@@ -16,7 +16,7 @@ inputs:
   saas_url:
     description: 'QuantumGuard SaaS Backend URL'
     required: false
-    default: 'https://quantum-guard-cli-backend.onrender.com'
+    default: 'https://quantumguard.enceladuslab.com'
 
   auto_remediate:
     description: 'Automatically rewrite legacy code'
